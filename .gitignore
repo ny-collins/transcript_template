@@ -1,0 +1,23 @@
+# ============================================================
+# LaTeX Build Artifacts
+# ============================================================
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.toc
+*.synctex.gz
+
+# ============================================================
+# Output Documents (Privacy Protection)
+# ============================================================
+# Prevents accidental committing of PDFs containing their
+# personal academic data to a public repo.
+*.pdf
+
+# ============================================================
+# Trademarked Assets (IP Protection)
+# ============================================================
+# Prevents the accidental upload of the university logo.
+UoN_logo.png
